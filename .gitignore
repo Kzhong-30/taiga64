@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+dist/
+build/
+*.egg-info/
+.env
+venv/
+env/
+
+# JavaScript
+node_modules/
+dist/
+build/
+*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Taiga specific
+/media/
+/static/
+/taiga/python/apps/taiga/static/
+/taiga/python/apps/taiga/media/
+/taiga/javascript/apps/taiga/dist/
+/taiga/javascript/apps/taiga/build/
